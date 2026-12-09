@@ -18,6 +18,7 @@ Then run `/setup-hugo-skills` once in each repository. The setup installs the de
 | `review` | user, agent | Review a change on the Standards, Bugs and Agreement axes. |
 | `simplify` | user, agent | Rebuild a change toward its simplest shape. |
 | `housekeeping` | user, schedule | Ship one small change that leaves the codebase simpler. |
+| `one-by-one` | user, agent | Walk through a list one item at a time and collect the user's rulings. |
 | `setup-hugo-skills` | user | Configure a repository for these skills. |
 
 Some skills use `grilling` and `domain-modeling` from [mattpocock/skills](https://github.com/mattpocock/skills). The setup installs them, and works with an existing `/setup-matt-pocock-skills` configuration.
