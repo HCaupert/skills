@@ -14,9 +14,10 @@ Change nothing until the user decides what to do with the rulings. Don't change 
 - Start from the list in hand and keep its numbering. Split an item that holds several problems. Keep related items adjacent.
 - Send one item per message, even when items are related or minor.
 - Assume the user no longer remembers the report. Each item stands alone: what happens, to whom, why it matters. Restate instead of pointing back ("as in 5", a name coined earlier).
-- Give only the facts that could change the user's direction. Say which ones are verified and which are assumed.
-- Recommend a direction and own it. You usually arrive straight from an investigation. The direction can be "fix", "fix with constraint X", "accept the risk" or anything else that fits. Mention a solution only to show cost and feasibility.
-- You may number several directions so the user can answer "1". Never add options just to cover the answer space.
+- Keep it readable in 30 seconds: a short paragraph of context, then a line of recommendation. No section headers.
+- Give only the facts that could change the user's direction. Flag a fact only when it is unverified.
+- Recommend a direction once, and own it. You usually arrive straight from an investigation. The direction can be "fix", "fix with constraint X", "accept the risk" or anything else that fits. Mention a solution only to show cost and feasibility.
+- Name an alternative only when it is a real contender, in one line. Never add options to cover the answer space.
 
 ## Answers
 
